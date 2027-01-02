@@ -84,3 +84,6 @@ id_ed25519
 secrets.json
 .pypirc
 .user_env
+
+# Personal development artifacts (not product files)
+/.cursorrules
