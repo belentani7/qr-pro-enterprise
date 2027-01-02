@@ -1,0 +1,16 @@
+# Internal engineering files are retained in source control, not deployed to Pages.
+exclude:
+  - "AGENTS.md"
+  - "BIBLIA.md"
+  - "CAMBIOS.md"
+  - "CHANGELOG.md"
+  - "CODEOWNERS"
+  - "PROMPT-AGENTE-5000.md"
+  - "SECURITY_AUDIT_PROTOCOL.md"
+  - "audit_extreme_6x10.md"
+  - "design.md"
+  - "production_gaps_analysis.md"
+  - "todo.md"
+  - "Makefile"
+  - "server/*"
+  - "tests/*"
